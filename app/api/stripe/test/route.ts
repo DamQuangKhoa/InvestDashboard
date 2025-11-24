@@ -5,7 +5,7 @@ import { withAuth } from "@/utils/auth-server";
 
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!);
 
-export const GET = withAuth(async function GET(request: NextRequest) {
+export const GET = withAuth(async function GET(_request: NextRequest) {
   try {
     await stripe.balance.retrieve();
 
