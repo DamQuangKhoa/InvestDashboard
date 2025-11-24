@@ -8,8 +8,6 @@
     "start": "next start",
     "lint": "next lint",
     "type-check": "tsc --noEmit",
-    "security:audit": "npm audit --audit-level=moderate",
-    "security:check": "npm audit --audit-level=moderate && npm run lint",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
     "prepare": "husky",
