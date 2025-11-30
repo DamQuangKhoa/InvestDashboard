@@ -18,6 +18,8 @@ A production-ready Next.js template featuring authentication, dark mode support,
 
 🤖️ Discord: [Invite link](https://discord.com/invite/TKKPzZheua)
 
+hello
+
 ## ✨ Features
 
 - 🔐 Authentication with Supabase
